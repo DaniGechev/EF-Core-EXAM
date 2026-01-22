@@ -1,0 +1,14 @@
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\bin\Debug\net10.0\SN.Core.exe
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\bin\Debug\net10.0\SN.Core.deps.json
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\bin\Debug\net10.0\SN.Core.runtimeconfig.json
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\bin\Debug\net10.0\SN.Core.dll
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\bin\Debug\net10.0\SN.Core.pdb
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\obj\Debug\net10.0\SN.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\obj\Debug\net10.0\SN.Core.AssemblyInfoInputs.cache
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\obj\Debug\net10.0\SN.Core.AssemblyInfo.cs
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\obj\Debug\net10.0\SN.Core.csproj.CoreCompileInputs.cache
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\obj\Debug\net10.0\SN.Core.dll
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\obj\Debug\net10.0\refint\SN.Core.dll
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\obj\Debug\net10.0\SN.Core.pdb
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\obj\Debug\net10.0\SN.Core.genruntimeconfig.cache
+C:\Users\ghzUser\Documents\BAZI DANNI\Ef-Exam\SN.Core\obj\Debug\net10.0\ref\SN.Core.dll
